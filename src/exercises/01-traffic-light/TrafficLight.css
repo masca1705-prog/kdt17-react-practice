@@ -60,9 +60,19 @@ body {
 }
 
 .message {
-  color: #334155;
   font-size: 24px;
   font-weight: 700;
+}
+
+.message.red {
+  color: #ff4848;
+}
+
+.message.yellow {
+  color: #ffce36;
+}
+.message.green {
+  color: #36dc75;
 }
 
 .actions {
@@ -86,5 +96,6 @@ body {
 }
 
 .actions button:active {
-  transform: scale(0, 96);
+  transform: scale(0.96);
 }
+
